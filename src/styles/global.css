@@ -13,7 +13,12 @@ body {
   line-height: 1.6;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   color: var(--color-heading);
   font-family: var(--font-heading);
   font-weight: var(--fw-heading);
@@ -28,4 +33,10 @@ a {
 img {
   max-width: 100%;
   display: block;
+}
+
+.container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 24px;
 }

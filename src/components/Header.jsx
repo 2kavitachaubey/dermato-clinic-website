@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import "./Header.css";
+import Button from "./Button";
 
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -11,7 +12,8 @@ const Header = () => {
     <header className="header">
       <div className="header-container">
         <Link to="/" className="logo" onClick={closeMenu}>
-          Dermato
+          <img src="/images/five-petal-flower.png" alt="" />
+          <span>Dermato</span>
         </Link>
         <nav className={menuOpen ? "nav open" : "nav"}>
           <NavLink to="/" onClick={closeMenu}>
@@ -30,9 +32,9 @@ const Header = () => {
             Contact
           </NavLink>
         </nav>
-        <Link to="/appointment" className="btn-primary header-btn">
+        <Button to="/appointment" variant="light" className="header-btn">
           Book Appointment
-        </Link>
+        </Button>
 
         <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)}>
           {menuOpen ? "✕" : "☰"}
