@@ -1,0 +1,9 @@
+.flower-icon {
+  object-fit: contain;
+  flex-shrink: 0;
+  transition: transform 0.6s;
+}
+
+.flower-hover:hover .flower-icon {
+  transform: rotate(180deg);
+}

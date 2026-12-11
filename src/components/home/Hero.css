@@ -31,7 +31,7 @@
 
 .hero-badge {
   position: absolute;
-  left: 0;
+  left: var(--container-padding);
   top: 30%;
   display: flex;
   align-items: center;
@@ -70,7 +70,7 @@
 /* right card */
 .hero-review {
   position: absolute;
-  right: 0;
+  right: var(--container-padding);
   top: 40%;
   width: 320px;
   display: flex;

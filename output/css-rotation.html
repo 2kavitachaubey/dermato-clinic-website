@@ -1,0 +1,73 @@
+<div id="treatment-rotation-demo">
+  <div class="rotation-stage" role="img" aria-label="A treatment card attached to a strip that turns around a fixed bottom point">
+    <div class="starting-strip"></div>
+    <div class="turning-strip"><span>Hair card</span></div>
+    <div class="fixed-point"></div>
+    <span class="pin-label">Fixed point</span>
+  </div>
+  <label class="form-label" for="treatment-angle">Angle <output class="tabular-nums" id="treatment-angle-value" aria-live="polite">0°</output></label>
+  <input class="form-range" id="treatment-angle" type="range" min="0" max="90" step="1" value="0">
+</div>
+<style>
+  #treatment-rotation-demo .rotation-stage {
+    position: relative;
+    height: 185px;
+    color: var(--foreground);
+  }
+  #treatment-rotation-demo .turning-strip,
+  #treatment-rotation-demo .starting-strip {
+    position: absolute;
+    left: calc(50% - 64px);
+    bottom: 42px;
+    height: 112px;
+    width: 2px;
+  }
+  #treatment-rotation-demo .starting-strip {
+    border-left: 2px dashed var(--muted-foreground);
+  }
+  #treatment-rotation-demo .turning-strip {
+    background: var(--viz-series-1, var(--primary));
+    transform-origin: bottom center;
+    transform: rotate(var(--angle, 0deg));
+  }
+  #treatment-rotation-demo .turning-strip span {
+    position: absolute;
+    bottom: 100%;
+    left: 1px;
+    transform: translateX(-50%);
+    padding: 4px 8px;
+    white-space: nowrap;
+    border: 1px solid var(--viz-series-1, var(--primary));
+    border-radius: 6px;
+    background: var(--background);
+  }
+  #treatment-rotation-demo .fixed-point,
+  #treatment-rotation-demo .pin-label {
+    position: absolute;
+    left: calc(50% - 63px);
+    transform: translateX(-50%);
+  }
+  #treatment-rotation-demo .fixed-point {
+    bottom: 37px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--foreground);
+  }
+  #treatment-rotation-demo .pin-label {
+    bottom: 10px;
+    white-space: nowrap;
+  }
+  #treatment-rotation-demo label { display: block; }
+</style>
+<script>
+  (() => {
+    const root = document.getElementById("treatment-rotation-demo");
+    const slider = root.querySelector("input");
+    const angle = root.querySelector("output");
+    slider.addEventListener("input", () => {
+      root.style.setProperty("--angle", slider.value + "deg");
+      angle.value = slider.value + "°";
+    });
+  })();
+</script>

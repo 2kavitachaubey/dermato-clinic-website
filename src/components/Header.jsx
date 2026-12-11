@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import "./Header.css";
 import Button from "./Button";
+import FlowerIcon from "./FlowerIcon";
 
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -32,7 +33,12 @@ const Header = () => {
             Contact
           </NavLink>
         </nav>
-        <Button to="/appointment" variant="light" className="header-btn">
+        <Button
+          to="/appointment"
+          variant="light"
+          className="header-btn flower-hover"
+        >
+          <FlowerIcon size={28} />
           Book Appointment
         </Button>
 

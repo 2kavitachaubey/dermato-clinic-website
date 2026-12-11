@@ -1,15 +1,15 @@
 /* Design tokens taken from the Dermato reference site's stylesheet */
 :root {
   /* ---- Brand colors ---- */
-  --color-primary: #986a3e;        /* bronze: buttons, accents, links */
-  --color-heading: #633b2c;        /* chestnut: all headings */
-  --color-text: #7a685d;           /* warm brown-gray: body text */
-  --color-dark: #101011;           /* near black: dark sections, footer */
+  --color-primary: #986a3e; /* bronze: buttons, accents, links */
+  --color-heading: #633b2c; /* chestnut: all headings */
+  --color-text: #7a685d; /* warm brown-gray: body text */
+  --color-dark: #101011; /* near black: dark sections, footer */
 
   /* ---- Backgrounds (warm cream scale) ---- */
-  --color-bg: #fdf7ef;             /* main page background */
-  --color-surface: #fffdf9;        /* cards, light panels, borders */
-  --color-surface-2: #f7ecdf;      /* darker cream: alternate sections */
+  --color-bg: #fdf7ef; /* main page background */
+  --color-surface: #fffdf9; /* cards, light panels, borders */
+  --color-surface-2: #f7ecdf; /* darker cream: alternate sections */
   --color-white: #ffffff;
 
   /* ---- Grays ---- */
@@ -21,7 +21,7 @@
   --color-primary-10: rgba(152, 106, 62, 0.1);
   --color-primary-50: rgba(152, 106, 62, 0.5);
   --color-primary-80: rgba(152, 106, 62, 0.8);
-  --color-heading-10: rgba(99, 59, 44, 0.1);   /* subtle borders */
+  --color-heading-10: rgba(99, 59, 44, 0.1); /* subtle borders */
   --color-white-10: rgba(255, 255, 255, 0.1);
   --color-white-30: rgba(255, 255, 255, 0.3);
   --color-white-40: rgba(255, 255, 255, 0.4);
@@ -34,14 +34,15 @@
   --fw-bold: 600;
 
   /* ---- Border radius (the site uses lots of rounded, pill shapes) ---- */
-  --radius-xs: 0.625rem;   /* 10px: inputs */
-  --radius-sm: 1.25rem;    /* 20px */
-  --radius-md: 1.875rem;   /* 30px: buttons, cards */
-  --radius-lg: 3.125rem;   /* 50px: large images */
-  --radius-xl: 6.25rem;    /* 100px */
+  --radius-xs: 0.625rem; /* 10px: inputs */
+  --radius-sm: 1.25rem; /* 20px */
+  --radius-md: 1.875rem; /* 30px: buttons, cards */
+  --radius-lg: 3.125rem; /* 50px: large images */
+  --radius-xl: 6.25rem; /* 100px */
   --radius-pill: 999px;
 
   /* ---- Layout ---- */
-  --container-width: 1280px;
+  --container-width: 1440px;
+  --container-padding: 20px;
   --section-padding: 6rem;
 }
