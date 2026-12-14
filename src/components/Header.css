@@ -58,7 +58,8 @@
     display: block;
   }
 
-  .header-btn {
+  /* .header in front makes this stronger than .btn { display: inline-flex } */
+  .header .header-btn {
     display: none;
   }
 
@@ -78,5 +79,20 @@
 
   .nav.open {
     display: flex;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-container {
+    padding: 14px var(--container-padding);
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  .logo img {
+    width: 36px;
+    height: 36px;
   }
 }

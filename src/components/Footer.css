@@ -127,4 +127,12 @@
     gap: 16px;
     text-align: center;
   }
+
+  .footer {
+    padding-top: 56px;
+  }
+
+  .footer-about p {
+    max-width: 100%;
+  }
 }

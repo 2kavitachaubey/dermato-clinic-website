@@ -109,7 +109,7 @@
   object-fit: cover;
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 1200px) {
   .hero {
     padding: 64px 0;
   }
@@ -127,5 +127,69 @@
 
   .hero-review {
     max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 40px 0 24px; /* less space below → image comes closer */
+  }
+
+  .hero-inner {
+    gap: 28px; /* space between text block and badge */
+  }
+
+  .hero-center {
+    width: 100%;
+    max-width: 100%; /* use the full screen width */
+    gap: 20px;
+  }
+
+  .hero h1 {
+    font-size: 3rem;
+    line-height: 1.05;
+  }
+
+  .hero-text {
+    max-width: 100%; /* paragraph also uses full width */
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+
+  .hero br {
+    display: none;
+  }
+
+  .hero-badge {
+    padding: 10px 24px 10px 10px;
+    gap: 14px;
+  }
+
+  .hero-badge-icon {
+    width: 64px;
+    height: 64px;
+  }
+
+  .hero-badge strong {
+    font-size: 1.5rem;
+  }
+
+  /* hide the review card on mobile */
+  .hero-review {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 32px 0 20px;
+  }
+
+  .hero h1 {
+    font-size: 2.6rem;
+  }
+
+  .hero-text {
+    font-size: 1.0625rem;
   }
 }

@@ -6,13 +6,13 @@ const Hero = () => {
       <div className="container hero-inner">
         <div className="hero-center">
           <h1>
-            Healthy,
+            Healthy,{" "}
             <br />
             confident skin <br />
             starts here
           </h1>
           <p className="hero-text">
-            Expert dermatology and gentle treatments,
+            Expert dermatology and gentle treatments,{" "}
             <br />
             designed around your skin and your goals.
             <br />

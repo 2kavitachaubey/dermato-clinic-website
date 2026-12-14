@@ -97,6 +97,10 @@
   transition: color 0.3s;
 }
 
+.treatments-notch p {
+  white-space: nowrap;
+}
+
 .treatments-notch:hover {
   color: var(--color-primary);
 }
@@ -110,19 +114,99 @@
   z-index: -1;
 }
 
+@media (max-width: 1024px) {
+  .treatments-box {
+    height: 600px;
+  }
+
+  .treatments-fan {
+    scale: 0.85;
+  }
+
+  .treatments-notch {
+    width: 420px;
+  }
+}
+
 @media (max-width: 768px) {
   .treatments-box {
     height: 420px;
     border-radius: var(--radius-md);
   }
 
+  /* shrink by real sizes instead of scale, so text stays readable */
   .treatments-fan {
-    scale: 0.65;
+    scale: 1;
+    bottom: -150px;
+  }
+
+  .fan-item {
+    height: 460px; /* arm length: shorter = pills closer to center */
+    width: 48px;
+    left: -24px; /* always minus half of width */
+  }
+
+  .fan-pill {
+    width: 48px;
+    height: 160px;
+    gap: 8px;
+  }
+
+  .fan-pill img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .fan-pill span {
+    font-size: 0.8rem;
   }
 
   .treatments-notch {
-    width: 240px;
+    width: 340px;
     height: 100px;
+    padding-bottom: 18px;
+    gap: 6px;
+  }
+}
+
+@media (max-width: 480px) {
+  .treatments-box {
+    height: 360px;
+  }
+
+  .treatments-fan {
+    scale: 1;
+    bottom: -120px;
+  }
+
+  .fan-item {
+    height: 380px;
+    width: 42px;
+    left: -21px;
+  }
+
+  .fan-pill {
+    width: 42px;
+    height: 140px;
+    gap: 6px;
+    padding-top: 6px;
+  }
+
+  .fan-pill img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .fan-pill span {
+    font-size: 0.75rem;
+  }
+
+  .treatments-notch {
+    width: 300px;
+    height: 88px;
+    padding-bottom: 14px;
+    gap: 4px;
+    font-size: 0.875rem;
   }
 }
 
