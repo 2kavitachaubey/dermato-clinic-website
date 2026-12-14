@@ -87,6 +87,26 @@
   }
 }
 
+/* smaller text on mobile */
+@media (max-width: 768px) {
+  .doctor-label {
+    font-size: 13px;
+  }
+
+  .doctor-content p {
+    font-size: 1rem;
+  }
+
+  .doctor-fact {
+    font-size: 0.9375rem;
+    padding: 8px 16px;
+  }
+
+  .doctor-name strong {
+    font-size: 1.375rem;
+  }
+}
+
 @media (max-width: 480px) {
   .doctor-photo img {
     height: 360px;
@@ -96,5 +116,13 @@
   .doctor-content {
     gap: 18px;
     padding: 0 8px;
+  }
+
+  .doctor-content h2 {
+    font-size: 2rem;
+  }
+
+  .doctor-fact {
+    font-size: 0.875rem;
   }
 }

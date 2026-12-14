@@ -130,9 +130,23 @@
 
   .footer {
     padding-top: 56px;
+    font-size: 0.9375rem;
   }
 
   .footer-about p {
     max-width: 100%;
+  }
+
+  /* smaller text on mobile */
+  .footer-logo {
+    font-size: 26px;
+  }
+
+  .footer-col h4 {
+    font-size: 18px;
+  }
+
+  .footer-badges span {
+    font-size: 13px;
   }
 }

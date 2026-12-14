@@ -46,3 +46,16 @@
   --container-padding: 20px;
   --section-padding: 6rem;
 }
+
+/* smaller space between sections on small screens */
+@media (max-width: 768px) {
+  :root {
+    --section-padding: 4rem; /* 64px */
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --section-padding: 2.5rem; /* 40px → gap between sections = 80px */
+  }
+}

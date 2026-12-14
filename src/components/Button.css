@@ -38,6 +38,14 @@
   transition: border-color 0.25s;
 }
 
+/* smaller buttons on small phones (all buttons on the site) */
+@media (max-width: 480px) {
+  .btn {
+    padding: 12px 22px;
+    font-size: 0.9375rem;
+  }
+}
+
 .btn-outline:hover {
   background: var(--color-heading);
   color: var(--color-white);
