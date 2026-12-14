@@ -5,20 +5,21 @@ const whyUs = [
     icon: "ri-shield-check-line",
     size: "big",
     color: "dark",
+    image: "/images/whyUs-doctor.jpg",
   },
   {
     title: "Modern equipment",
     text: "Up-to-date tools for accurate diagnosis and treatment.",
     icon: "ri-microscope-line",
     size: "wide",
-    color: "white",
+    color: "cream",
   },
   {
     title: "Gentle care",
     text: "Treatments chosen to suit even sensitive skin.",
     icon: "ri-heart-3-line",
     size: "small",
-    color: "cream",
+    color: "white",
   },
   {
     title: "Quick visits",

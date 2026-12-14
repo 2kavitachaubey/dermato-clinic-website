@@ -4,6 +4,7 @@ import Treatment from "../components/home/Treatment";
 import Intro from "../components/home/Intro";
 import Doctor from "../components/home/Doctor";
 import WhyUs from "../components/home/WhyUs";
+import Condition from "../components/home/Condition";
 
 const Home = () => {
   return (
@@ -13,6 +14,7 @@ const Home = () => {
       <Intro />
       <Doctor />
       <WhyUs />
+      <Condition />
     </div>
   );
 };
