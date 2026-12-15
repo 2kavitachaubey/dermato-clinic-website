@@ -1,7 +1,9 @@
 .footer {
-  background: var(--color-surface);
+  background: var(--color-surface-2);
   color: var(--color-text);
-  padding-top: 80px;
+  padding-top: 96px;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  overflow: hidden;
 }
 
 .footer-container {
@@ -10,24 +12,27 @@
   padding: 0 var(--container-padding);
 }
 
-/* for all column */
+/* ---- Columns ---- */
 .footer-grid {
   display: grid;
   grid-template-columns: 2fr 1fr 1fr 1.5fr;
   gap: 48px;
-  padding-bottom: 60px;
+  padding-bottom: 64px;
 }
 
-/* col 1 */
+/* ---- Col 1: logo + about ---- */
 .footer-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   font-family: var(--font-heading);
-  font-size: 32px;
+  font-size: 34px;
   color: var(--color-heading);
 }
 
 .footer-about p {
-  margin: 16px 0 24px;
-  max-width: 320px;
+  margin: 20px 0 28px;
+  max-width: 340px;
 }
 
 .footer-badges {
@@ -39,30 +44,32 @@
 .footer-badges span {
   border: 1px solid var(--color-heading-10);
   color: var(--color-heading);
-  background: var(--color-surface-2);
-  padding: 6px 14px;
+  background: var(--color-surface);
+  padding: 6px 16px;
   border-radius: var(--radius-pill);
   font-size: 14px;
 }
 
-/* col 2 3 4 */
+/* ---- Col 2, 3, 4 ---- */
 .footer-col {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  align-items: flex-start;
+  gap: 14px;
 }
 
 .footer-col h4 {
   color: var(--color-heading);
-  font-size: 20px;
-  margin-bottom: 8px;
+  font-size: 22px;
+  margin-bottom: 6px;
 }
 
 .footer a {
-  transition: color 0.2s;
+  transition: color 0.2s ease;
 }
 
-.footer a:hover {
+.footer-col a:hover,
+.footer-logo:hover {
   color: var(--color-primary);
 }
 
@@ -78,12 +85,15 @@
   line-height: 1.5;
 }
 
+/* ---- Bottom bar ---- */
 .footer-bottom {
   border-top: 1px solid var(--color-heading-10);
-  padding: 24px 0;
+  padding: 28px 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 16px;
+  font-size: 15px;
 }
 
 .footer-social {
@@ -92,54 +102,93 @@
 }
 
 .footer-social a {
-  width: 40px;
-  height: 40px;
-  border-radius: 30%;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
   border: 1px solid var(--color-heading-10);
+  background: var(--color-surface);
   color: var(--color-heading);
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 18px;
-  transition: all 0.3s;
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
 }
 
 .footer-social a:hover {
-  background: var(--color-surface-2);
-  /* border-color: var(--color-primary); */
-  color: var(--color-heading);
-  transform: translateY(-3px); /* lifts up a little */
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-white);
+  transform: translateY(-3px);
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .footer-social a {
+    transition: none;
+  }
+
+  .footer-social a:hover {
+    transform: none;
+  }
+}
+
+/* ---- Giant wordmark at the very bottom ---- */
+.footer-wordmark {
+  font-family: var(--font-heading);
+  font-size: 23vw;
+  line-height: 0.8;
+  letter-spacing: -0.04em;
+  text-align: center;
+  color: var(--color-heading);
+  opacity: 0.2;
+  white-space: nowrap;
+  user-select: none;
+  pointer-events: none;
+  padding-bottom: 0.1em;
+}
+
+.footer a:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 4px;
+}
+
+/* ---- Tablet ---- */
 @media (max-width: 900px) {
   .footer-grid {
     grid-template-columns: 1fr 1fr;
   }
+
+  .footer {
+    border-radius: var(--radius-md) var(--radius-md) 0 0;
+  }
 }
 
+/* ---- Mobile ---- */
 @media (max-width: 600px) {
+  .footer {
+    padding-top: 56px;
+    font-size: 0.9375rem;
+  }
+
   .footer-grid {
     grid-template-columns: 1fr;
     gap: 36px;
   }
+
   .footer-bottom {
     flex-direction: column;
-    gap: 16px;
     text-align: center;
-  }
-
-  .footer {
-    padding-top: 56px;
-    font-size: 0.9375rem;
   }
 
   .footer-about p {
     max-width: 100%;
   }
 
-  /* smaller text on mobile */
   .footer-logo {
-    font-size: 26px;
+    font-size: 28px;
   }
 
   .footer-col h4 {

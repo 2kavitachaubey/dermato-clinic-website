@@ -5,6 +5,11 @@
   padding: 0;
 }
 
+/* same color as the footer, so any space below the page blends in */
+html {
+  background: var(--color-surface-2);
+}
+
 body {
   background: var(--color-bg);
   color: var(--color-text);
