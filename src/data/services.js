@@ -42,7 +42,7 @@ const services = [
   {
     id: "acne-treatment",
     title: "Acne Treatment",
-    image: "/images/services/acne-treatment.png",
+    image: "/images/services/acne-treatment.jpg",
   },
 ];
 
