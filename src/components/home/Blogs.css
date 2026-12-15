@@ -1,0 +1,134 @@
+.blog-preview {
+  padding: var(--section-padding) 0;
+}
+
+/* ---- Heading row ---- */
+.blog-preview-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  padding-bottom: 24px;
+  margin-bottom: 40px;
+  border-bottom: 1px solid var(--color-heading-10);
+}
+
+.blog-preview-head h2 {
+  font-size: clamp(2.25rem, 5vw, 4rem);
+}
+
+.blog-preview-all {
+  color: var(--color-heading);
+  font-weight: var(--fw-bold);
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+.blog-preview-all:hover {
+  color: var(--color-primary);
+}
+
+/* ---- Two columns ---- */
+.blog-preview-body {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 48px;
+}
+
+/* ---- Shared label ---- */
+.blog-label {
+  color: var(--color-primary);
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* ---- Featured post ---- */
+.blog-featured {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.blog-featured-img {
+  aspect-ratio: 16 / 9;
+  border-radius: 24px;
+  overflow: hidden;
+  background: var(--color-surface-2);
+  margin-bottom: 4px;
+}
+
+.blog-featured-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.blog-featured:hover .blog-featured-img img {
+  transform: scale(1.04);
+}
+
+.blog-featured h3 {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  transition: color 0.3s ease;
+}
+
+.blog-featured:hover h3 {
+  color: var(--color-primary);
+}
+
+.blog-featured p {
+  max-width: 620px;
+}
+
+/* ---- List of posts ---- */
+.blog-list {
+  list-style: none;
+}
+
+.blog-list-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 28px 0;
+  border-top: 1px solid var(--color-heading-10);
+}
+
+.blog-list li:first-child .blog-list-item {
+  border-top: none;
+  padding-top: 0;
+}
+
+.blog-list-title {
+  color: var(--color-heading);
+  font-family: var(--font-heading);
+  font-size: clamp(1.25rem, 2vw, 1.625rem);
+  line-height: 1.25;
+  transition: color 0.3s ease;
+}
+
+.blog-list-item:hover .blog-list-title {
+  color: var(--color-primary);
+}
+
+.blog-featured:focus-visible,
+.blog-list-item:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 6px;
+  border-radius: 8px;
+}
+
+/* ---- Tablet & mobile ---- */
+@media (max-width: 768px) {
+  .blog-preview-body {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .blog-list li:first-child .blog-list-item {
+    border-top: 1px solid var(--color-heading-10);
+    padding-top: 28px;
+  }
+}

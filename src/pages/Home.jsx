@@ -8,6 +8,7 @@ import Condition from "../components/home/Condition";
 import Testimonials from "../components/home/Testimonials";
 import Faqs from "../components/home/Faqs";
 import CtaBand from "../components/home/CtaBand";
+import Blogs from "../components/home/Blogs";
 
 const Home = () => {
   return (
@@ -19,6 +20,7 @@ const Home = () => {
       <WhyUs />
       <Condition />
       <Testimonials />
+      <Blogs />
       <Faqs />
       <CtaBand />
     </div>
