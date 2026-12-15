@@ -1,0 +1,120 @@
+.faq {
+  padding: var(--section-padding) 0;
+  background: var(--color-surface-2);
+}
+
+.faq-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  padding-bottom: 24px;
+  margin-bottom: 40px;
+  border-bottom: 1px solid var(--color-heading-10);
+}
+
+.faq-head h2 {
+  font-size: clamp(2.25rem, 5vw, 4rem);
+}
+
+.faq-head a {
+  color: var(--color-heading);
+  font-weight: var(--fw-bold);
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+.faq-head a:hover {
+  color: var(--color-primary);
+}
+
+.faq-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.faq-list {
+  list-style: none;
+}
+
+.faq-question {
+  width: 100%;
+  min-height: 64px;
+  padding: 20px 0;
+  display: flex;
+  align-items: baseline;
+  gap: 24px;
+  background: none;
+  border: none;
+  border-bottom: 1px solid var(--color-heading-10);
+  color: var(--color-text);
+  font-family: var(--font-heading);
+  font-size: clamp(1.125rem, 2vw, 1.5rem);
+  text-align: left;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.faq-question:hover,
+.faq-question.is-active {
+  color: var(--color-heading);
+}
+
+.faq-num {
+  width: 32px;
+  flex-shrink: 0;
+  color: var(--color-primary);
+  font-size: 18px;
+}
+
+.faq-text {
+  flex: 1;
+}
+
+.faq-question i {
+  color: var(--color-primary);
+  font-size: 20px;
+  align-self: center;
+}
+
+.faq-answer {
+  background: var(--color-surface);
+  border-radius: 24px;
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: sticky;
+  top: 120px;
+}
+
+.faq-answer-label {
+  color: var(--color-primary);
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.faq-answer h3 {
+  font-size: clamp(1.5rem, 2.5vw, 2.125rem);
+}
+
+.faq-answer p {
+  font-size: 17px;
+}
+
+/* ---- Tablet & mobile ---- */
+@media (max-width: 768px) {
+  .faq-body {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .faq-answer {
+    position: static;
+    padding: 28px;
+  }
+}

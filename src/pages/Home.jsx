@@ -5,6 +5,8 @@ import Intro from "../components/home/Intro";
 import Doctor from "../components/home/Doctor";
 import WhyUs from "../components/home/WhyUs";
 import Condition from "../components/home/Condition";
+import Testimonials from "../components/home/Testimonials";
+import Faqs from "../components/home/Faqs";
 
 const Home = () => {
   return (
@@ -15,6 +17,8 @@ const Home = () => {
       <Doctor />
       <WhyUs />
       <Condition />
+      <Testimonials />
+      <Faqs />
     </div>
   );
 };
