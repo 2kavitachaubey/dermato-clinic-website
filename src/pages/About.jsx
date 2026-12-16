@@ -1,9 +1,12 @@
-import React from "react";
+import PageHeader from "../components/PageHeader";
 
 const About = () => {
   return (
     <div>
-      <h1>About page</h1>
+      <PageHeader
+        title="About us"
+        subtitle="Expert dermatology care, built on trust and a gentle touch."
+      />
     </div>
   );
 };
