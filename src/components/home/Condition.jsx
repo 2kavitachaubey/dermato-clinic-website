@@ -3,6 +3,7 @@ import conditions from "../../data/condition";
 import Button from "../Button";
 import { Link } from "react-router-dom";
 import "./Condition.css";
+import ArrowIcon from "../ArrowIcon";
 
 const Condition = () => {
   return (
@@ -23,7 +24,7 @@ const Condition = () => {
         <ul className="conditions-list">
           {conditions.map((item, idx) => (
             <li key={item.id}>
-              <Link to="/services" className="condition-row">
+              <Link to="/services" className="condition-row hover-arrow-icon">
                 <span className="condition-num">
                   {String(idx + 1).padStart(2, "0")}
                 </span>
@@ -32,9 +33,7 @@ const Condition = () => {
                   <span>{item.text}</span>
                 </span>
 
-                <span className="condition-arrow">
-                  <i className="ri-arrow-right-up-line"></i>
-                </span>
+                <ArrowIcon />
               </Link>
             </li>
           ))}
