@@ -3,7 +3,7 @@ import FlowerIcon from "./FlowerIcon";
 import "./PageHeader.css";
 import { Link } from "react-router-dom";
 
-const PageHeader = ({ title, subtitle, crumbs = [] }) => {
+const PageHeader = ({ linkTitle, title, subtitle, crumbs = [] }) => {
   return (
     <section className="page-header container">
       <div className="page-header__band">
@@ -30,7 +30,7 @@ const PageHeader = ({ title, subtitle, crumbs = [] }) => {
             /
           </span>
           <span className="page-header__current" aria-current="page">
-            {title}
+            {linkTitle || title}
           </span>
         </nav>
         <h1 className="page-header__title">{title}</h1>

@@ -1,0 +1,119 @@
+/* ---- Services page: grid of service cards ---- */
+
+.services {
+  padding: var(--section-padding) 0;
+}
+
+/* auto-fill makes as many 320px+ columns as fit:
+   3 on desktop, 2 on tablet, 1 on phone, with no media queries.
+   min(320px, 100%) stops cards overflowing on very small phones. */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
+  gap: 24px;
+}
+
+/* ---- Card ---- */
+.service-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 12px 12px 24px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-heading-10);
+  border-radius: var(--radius-md);
+  color: var(--color-text);
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px var(--color-primary-10);
+}
+
+/* keyboard users see where they are */
+.service-card:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 4px;
+}
+
+/* ---- Image + category badge ---- */
+.service-card__image {
+  position: relative; /* anchor for the badge */
+  overflow: hidden; /* keeps the zoomed image inside the rounded corners */
+  border-radius: 22px;
+}
+
+.service-card__image img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+
+.service-card:hover .service-card__image img {
+  transform: scale(1.05);
+}
+
+.service-card__badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  color: var(--color-heading);
+  font-size: 12px;
+  font-weight: var(--fw-bold);
+}
+
+/* ---- Text ---- */
+.service-card h3,
+.service-card p,
+.service-card__footer {
+  padding: 0 12px;
+}
+
+.service-card h3 {
+  font-size: 1.625rem;
+  line-height: 1.2;
+}
+
+.service-card p {
+  margin-top: -8px; /* sit a little closer to the title */
+  line-height: 1.55;
+}
+
+/* ---- Footer: "Learn more" + arrow ---- */
+.service-card__footer {
+  margin-top: auto; /* pushes the footer to the bottom so all cards line up */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.service-card__more {
+  color: var(--color-primary);
+  font-weight: var(--fw-bold);
+}
+
+/* ---- Phone ---- */
+@media (max-width: 480px) {
+  .services-grid {
+    gap: 16px;
+  }
+
+  .service-card {
+    border-radius: var(--radius-sm);
+  }
+
+  .service-card__image img {
+    height: 200px;
+  }
+
+  .service-card h3 {
+    font-size: 1.375rem;
+  }
+}

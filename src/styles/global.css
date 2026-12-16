@@ -40,6 +40,16 @@ img {
   display: block;
 }
 
+/* hidden on screen but still read by screen readers (e.g. form labels) */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
 .container {
   max-width: var(--container-width);
   margin: 0 auto;
