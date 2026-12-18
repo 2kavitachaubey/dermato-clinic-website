@@ -1,0 +1,284 @@
+/* ---- Layout: main content + sidebar ---- */
+.service-detail {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 40px;
+  padding: var(--section-padding) 0;
+}
+
+/* grows to fill; below 560px the sidebar wraps underneath */
+.service-detail__main {
+  flex: 999 1 560px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.service-detail__sidebar {
+  flex: 1 1 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: sticky; /* stays in view while the main column scrolls */
+  top: 100px;
+}
+
+.service-detail h2 {
+  font-size: 2rem;
+  line-height: 1.15;
+}
+
+/* ---- Image ---- */
+.service-detail__image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+}
+
+/* ---- Overview ---- */
+.service-detail__overview {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.eyebrow {
+  color: var(--color-primary);
+  font-size: 0.875rem;
+  font-weight: var(--fw-bold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.service-detail__overview p {
+  max-width: 720px;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+
+/* ---- Benefits ---- */
+.service-detail__benefits,
+.service-detail__faq {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.benefits-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.benefits-list__item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 20px;
+  border: 1px solid var(--color-heading-10);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-heading);
+}
+
+.benefits-list__item i {
+  flex: none;
+  color: var(--color-primary);
+  font-size: 24px;
+}
+
+/* ---- FAQ accordion ---- */
+.faq-item {
+  border: 1px solid var(--color-heading-10);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  overflow: hidden;
+  transition: border-color 0.3s;
+}
+
+.faq-item.open {
+  border-color: var(--color-primary-50);
+}
+
+.faq-item__question {
+  width: 100%;
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 22px;
+  border: none;
+  background: none;
+  color: var(--color-heading);
+  font: inherit;
+  font-size: 1.0625rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.faq-item__icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--color-surface-2);
+  color: var(--color-primary);
+  font-size: 18px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.faq-item.open .faq-item__icon {
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
+.faq-item__answer {
+  margin: 0;
+  padding: 0 22px 20px;
+  line-height: 1.7;
+}
+
+/* ---- Sidebar cards ---- */
+.glance-card,
+.other-services {
+  display: flex;
+  flex-direction: column;
+  padding: 28px;
+  border-radius: var(--radius-md);
+}
+
+.glance-card h2,
+.other-services h2 {
+  font-size: 1.625rem;
+}
+
+/* At a glance */
+.glance-card {
+  gap: 18px;
+  border: 1px solid var(--color-heading-10);
+  background: var(--color-surface);
+}
+
+.glance-card dl {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+
+.glance-card dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--color-heading-10);
+}
+
+.glance-card dd {
+  margin: 0;
+  color: var(--color-heading);
+  font-weight: var(--fw-bold);
+  text-align: right;
+}
+
+.glance-card .btn {
+  justify-content: center;
+}
+
+/* Other services */
+.other-services {
+  gap: 4px;
+  background: var(--color-surface-2);
+}
+
+.other-services h2 {
+  margin-bottom: 8px;
+}
+
+.other-services__link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 48px;
+  border-bottom: 1px solid var(--color-heading-10);
+  color: var(--color-heading);
+  transition: color 0.3s;
+}
+
+.other-services__link i {
+  color: var(--color-primary);
+  transition: transform 0.3s;
+}
+
+.other-services__link:hover {
+  color: var(--color-primary);
+}
+
+.other-services__link:hover i {
+  transform: translateX(4px);
+}
+
+.other-services__all {
+  margin-top: 12px;
+  color: var(--color-primary);
+  font-weight: var(--fw-bold);
+}
+
+/* ---- Not found ---- */
+.service-missing {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+}
+
+/* ---- Tablet: sidebar sits underneath, so it shouldn't stick ---- */
+@media (max-width: 991px) {
+  .service-detail__sidebar {
+    position: static;
+  }
+}
+
+/* ---- Phone ---- */
+@media (max-width: 480px) {
+  .service-detail {
+    gap: 32px;
+  }
+
+  .service-detail__main {
+    gap: 36px;
+  }
+
+  .service-detail h2 {
+    font-size: 1.625rem;
+  }
+
+  .service-detail__image {
+    border-radius: var(--radius-sm);
+  }
+
+  .glance-card,
+  .other-services {
+    padding: 22px;
+    border-radius: var(--radius-sm);
+  }
+
+  .faq-item__question {
+    padding: 14px 18px;
+    font-size: 1rem;
+  }
+
+  .faq-item__answer {
+    padding: 0 18px 18px;
+  }
+}
