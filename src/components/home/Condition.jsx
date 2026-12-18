@@ -1,4 +1,3 @@
-import React from "react";
 import conditions from "../../data/condition";
 import Button from "../Button";
 import { Link } from "react-router-dom";

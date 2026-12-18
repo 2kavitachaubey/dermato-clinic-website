@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const Counter = ({ target, suffix = "", duration = 1000 }) => {
   const [count, setCount] = useState(0);

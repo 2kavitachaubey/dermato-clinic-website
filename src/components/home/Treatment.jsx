@@ -1,11 +1,10 @@
-import React from "react";
 import services from "../../data/services";
 import { Link } from "react-router-dom";
 import "./Treatment.css";
 import FlowerIcon from "../FlowerIcon";
 
 const Treatment = () => {
-  const items = [...services, ...services];
+  const items = [...services];
   return (
     <section className="treatment">
       <div className="container">

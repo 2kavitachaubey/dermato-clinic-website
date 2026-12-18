@@ -1,4 +1,3 @@
-import React from "react";
 import "./FlowerIcon.css";
 
 const FlowerIcon = ({ size = 28, className = "" }) => {
